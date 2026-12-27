@@ -7,7 +7,15 @@ DOMAIN-SUFFIX,googlemail.com
 DOMAIN,userlocations.googleapis.com
 
 # ===== Claude / Anthropic =====
-# CDN / 认证 / 内容
+# 核心域名
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,clau.de
+DOMAIN-SUFFIX,claudemcpclient.com
+DOMAIN-SUFFIX,claudemcpcontent.com
+DOMAIN-SUFFIX,claudeusercontent.com
+# CDN和静态资源 / 认证 / 内容
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,anthropic.com.cdn.cloudflare.net
 DOMAIN,anthropic.auth0.com
@@ -25,6 +33,7 @@ DOMAIN,cdn.usefathom.com
 # IP 段兜底：域名规则因 DoH/ECH 失效时的最后防线
 IP-CIDR,160.79.104.0/21,no-resolve
 IP-CIDR6,2607:6bc0::/32,no-resolve
+IP-ASN,399358,no-resolve
 # ===== Claude 分流结束 =====
 
 DOMAIN-SUFFIX,stripe.com
